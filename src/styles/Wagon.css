@@ -1,0 +1,33 @@
+.wagon {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin: 0 -2px;
+}
+
+.wagon__image {
+  height: 80px;
+  width: auto;
+  display: block;
+  image-rendering: pixelated;
+}
+
+.wagon__type-indicator {
+  position: absolute;
+  bottom: -20px;
+  font-size: 9px;
+  color: rgba(255, 255, 255, 0.5);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.wagon--head .wagon__image {
+  height: 85px;
+}
+
+.wagon--emu-powered .wagon__image,
+.wagon--powered .wagon__image {
+  filter: brightness(1.1);
+}
