@@ -1,0 +1,90 @@
+.scene {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.scene__background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.scene__sky {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60%;
+  background: linear-gradient(to bottom, #87CEEB 0%, #E0F6FF 100%);
+}
+
+.scene__ground {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 40%;
+  background: linear-gradient(to bottom, #8B7355 0%, #654321 100%);
+}
+
+.scene__track {
+  position: absolute;
+  bottom: 35%;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: repeating-linear-gradient(
+    90deg,
+    #4a4a4a 0px,
+    #4a4a4a 20px,
+    transparent 20px,
+    transparent 40px
+  );
+}
+
+.scene__track::before {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: repeating-linear-gradient(
+    90deg,
+    #4a4a4a 0px,
+    #4a4a4a 20px,
+    transparent 20px,
+    transparent 40px
+  );
+}
+
+.scene__track::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 100%;
+  height: 12px;
+  background: repeating-linear-gradient(
+    90deg,
+    #654321 0px,
+    #654321 15px,
+    #8B7355 15px,
+    #8B7355 30px
+  );
+  z-index: -1;
+}
+
+.scene__content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
